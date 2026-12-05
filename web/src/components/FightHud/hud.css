@@ -1,0 +1,119 @@
+.hud-wrap {
+  position: fixed;
+  left: 0;
+  right: 0;
+  top: calc(var(--ui-scale) * 13px);
+  display: flex;
+  justify-content: center;
+  pointer-events: none;
+}
+.hud {
+  position: relative;
+  width: 700px;
+  height: 75px;
+  font-family: var(--font-hud);
+  color: #f4f4f5;
+  line-height: 1;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.35);
+}
+.hud > * {
+  position: absolute;
+}
+.hud-line {
+  top: 8px;
+  width: 2.5px;
+  height: 60px;
+  border-radius: 2px;
+}
+.hud-line.left {
+  left: 4px;
+  background: linear-gradient(to bottom, transparent, #7ee07f 20%, #7ee07f 75%, transparent);
+  box-shadow: 0 0 6px rgba(126, 224, 127, 0.55);
+}
+.hud-line.right {
+  left: 691px;
+  background: linear-gradient(to bottom, transparent, rgba(255, 255, 255, 0.55) 20%, rgba(255, 255, 255, 0.55) 75%, transparent);
+}
+.hud-team {
+  top: 11px;
+  display: flex;
+  flex-direction: column;
+}
+.hud-team.a {
+  left: 31px;
+}
+.hud-team.b {
+  right: 37px;
+  align-items: flex-end;
+}
+.hud-label {
+  font-size: 7.5px;
+  font-weight: 600;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  color: #a78bfa;
+  text-shadow: none;
+}
+.hud-team.b .hud-label {
+  margin-right: -3px;
+}
+.hud-name {
+  margin-top: 9.5px;
+  font-size: 25.7px;
+  font-weight: 500;
+  text-transform: uppercase;
+  max-width: 220px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.hud-score {
+  top: 9px;
+  font-size: 45.7px;
+  font-weight: 400;
+  transform: translateX(-50%);
+}
+.hud-score.a {
+  left: 246px;
+}
+.hud-score.b {
+  left: 457px;
+}
+.hud-time {
+  left: 347.5px;
+  top: 3.5px;
+  transform: translateX(-50%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.hud-time .hud-label {
+  margin-right: -3px;
+}
+.hud-clock {
+  margin-top: 15px;
+  font-size: 22px;
+  font-weight: 500;
+}
+.hud-clock.inf {
+  font-family: var(--font-ui);
+  font-size: 22px;
+  font-weight: 700;
+  margin-top: 13px;
+  text-shadow: 0 0 8px rgba(168, 85, 247, 0.9);
+}
+.hud-accent {
+  left: 32px;
+  width: 631px;
+  top: 66px;
+  height: 2px;
+  background: linear-gradient(
+    to right,
+    transparent,
+    rgba(147, 51, 234, 0.75) 12%,
+    rgba(168, 85, 247, 0.85) 50%,
+    rgba(147, 51, 234, 0.75) 88%,
+    transparent
+  );
+  box-shadow: 0 0 8px rgba(168, 85, 247, 0.45);
+}
